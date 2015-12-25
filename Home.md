@@ -27,10 +27,24 @@ mysqladmin -uroot -p processlist
       <td></td>
    </tr>
    <tr>
-      <td> Id  User  Host         db  Command  Time State Info            </td>
+      <td> Id   </td>
+      <td> User </td>
+      <td> Host </td>
+      <td> db </td>
+      <td> Command  </td>
+      <td> Time  </td>
+      <td> State </td>
+      <td> Info </td>
    </tr>
    <tr>
-      <td> 8   root   localhost    -  Query   0          show processlist </td>
+      <td> 8  </td>
+      <td> root  </td>
+      <td> localhost  </td>
+      <td>  -  </td>
+      <td> Query  </td>
+      <td> 0       </td>
+      <td> - </td>
+      <td> show processlist </td>
    </tr>
    <tr>
       <td></td>
