@@ -22,11 +22,20 @@ SHOW GRANTS FOR user@'%' ,指导原则就是，每个账户只有需要解决所
 mysqladmin -uroot -p -i 5 ping # printout 'mysql is alive' per 5 seconds  
 mysqladmin -uroot -p status # Uptime: 394 Threads: 1 Questions: 7 slow queries: 0 Opens: 15 Flush tables : 1 ...  
 mysqladmin -uroot -p processlist  
-+----+------+-----------+----+---------+------+-------+------------------+
-| Id | User | Host      | db | Command | Time | State | Info             |
-+----+------+-----------+----+---------+------+-------+------------------+
-| 8  | root | localhost |    | Query   | 0    |       | show processlist |
-+----+------+-----------+----+---------+------+-------+------------------+
+<table>
+   <tr>
+      <td></td>
+   </tr>
+   <tr>
+      <td> Id  User  Host         db  Command  Time State Info            </td>
+   </tr>
+   <tr>
+      <td> 8   root   localhost    -  Query   0          show processlist </td>
+   </tr>
+   <tr>
+      <td></td>
+   </tr>
+</table>
 
 ### 7. 大量数据的INSERT:  
 7.1 INSERT INTO ... VALUES (),(),()..  
