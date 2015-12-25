@@ -24,9 +24,6 @@ mysqladmin -uroot -p status # Uptime: 394 Threads: 1 Questions: 7 slow queries: 
 mysqladmin -uroot -p processlist  
 <table>
    <tr>
-      <td></td>
-   </tr>
-   <tr>
       <td> Id   </td>
       <td> User </td>
       <td> Host </td>
@@ -45,9 +42,6 @@ mysqladmin -uroot -p processlist
       <td> 0       </td>
       <td> - </td>
       <td> show processlist </td>
-   </tr>
-   <tr>
-      <td></td>
    </tr>
 </table>
 
